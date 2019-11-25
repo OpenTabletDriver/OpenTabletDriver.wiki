@@ -1,0 +1,20 @@
+# FAQ (Linux)
+
+## The driver fails to open the tablet (DeviceIOException)
+This occurs because you lack the permissions to open a device stream. This can be fixed via the following fixes:
+##### Simple fix; requires you to type your password every time
+  1. Run OpenTabletDriver as root (sudo)
+##### Permanent fix; requires modifying system files `(etc/udev)`
+  1. Open `/etc/udev/rules.d/30-tablet.rules` as root with a text editor
+  2. Depending on your tablet, use this template to add a new line to the file
+
+`
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="[vendorId]", ATTRS{idProduct}=="[productId]", MODE="0660", GROUP="users"
+`
+
+  3. Replace `[vendorId]` and `[productId]` with the equivalent in the tablet's `.xml` in the `OpenTabletDriver/Configurations` directory. You must convert the value from the decimal value to its hexidecimal equivalent.
+  4. Save the file.
+  5. Run `udevadm control --reload` as root to reload the new permissions
+  6. Check to make sure your user is part of the `users` group
+     - Run `groups [username]` to check what groups you are a member of.
+     - Run `usermod -a -G users [username]` to add yourself if needed.
