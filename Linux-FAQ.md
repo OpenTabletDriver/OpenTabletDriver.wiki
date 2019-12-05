@@ -12,7 +12,7 @@ This occurs because you lack the permissions to open a device stream. This can b
 SUBSYSTEM=="hidraw", ATTRS{idVendor}=="[vendorId]", ATTRS{idProduct}=="[productId]", MODE="0660", GROUP="users"
 `
 
-  3. Replace `[vendorId]` and `[productId]` with the equivalent in the tablet's `.xml` in the `OpenTabletDriver/Configurations` directory. You must convert the value from the decimal value to its hexidecimal equivalent.
+  3. Replace `[vendorId]` and `[productId]` with the equivalent in the tablet's `.xml` in the `OpenTabletDriver/Configurations` directory. You must convert the value from the decimal value to its hexadecimal equivalent.
   4. Save the file.
   5. Run `udevadm control --reload` as root to reload the new permissions
   6. Check to make sure your user is part of the `users` group
