@@ -6,4 +6,4 @@ Welcome to the OpenTabletDriver wiki. You can find useful information about Open
 
 FAQs exist for all platforms because of the nature of cross-platform software. Below you can find the FAQs.
 
-- [Linux FAQ](Linux-FAQ.md)
+- [Linux FAQ](https://github.com/InfinityGhost/OpenTabletDriver/wiki/Linux-FAQ)
