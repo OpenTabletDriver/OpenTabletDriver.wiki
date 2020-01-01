@@ -1,5 +1,17 @@
 # FAQ (Linux)
 
+## I have a "ghost cursor" (constantly alternating cursor position)
+This occurs because another program is reading the tablet at the same time as OpenTabletDriver. ([#68](https://github.com/InfinityGhost/OpenTabletDriver/issues/68))
+##### Temporarily disable the `wacom` module
+  1. Run `sudo rmmod wacom`
+  > This will disable the module until your modules are reloaded, ex: on restart, other power events.
+##### Permanently disable the `wacom` module
+  1. Add this line to `/etc/modprobe.d/blacklist.conf` (create if it doesn't exist)
+```
+blacklist wacom
+```
+  2. Run `sudo rmmod wacom`
+  > Note: this will make the wacom drivers no longer function
 ## The driver fails to open the tablet (DeviceIOException)
 This occurs because you lack the permissions to open a device stream. This can be fixed via the following fixes:
 ##### Simple fix; requires you to type your password every time
