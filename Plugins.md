@@ -18,7 +18,7 @@ Drop the `.dll` file in the folder
 
 ### Requirements
 - [.NET Core 3.1 SDK](https://dotnet.microsoft.com/download/dotnet-core/3.1)
-- TabletDriverPlugin NuGet package
+- [TabletDriverPlugin NuGet package](https://www.nuget.org/packages/TabletDriverPlugin/)
 - Some knowledge of C# and .NET
 
 ### Overview
