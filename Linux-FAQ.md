@@ -30,3 +30,7 @@ SUBSYSTEM=="hidraw", ATTRS{idVendor}=="[vendorId]", ATTRS{idProduct}=="[productI
   6. Check to make sure your user is part of the `users` group
      - Run `groups [username]` to check what groups you are a member of.
      - Run `usermod -a -G users [username]` to add yourself if needed.
+
+## Notice for UCLogic tablet owners
+If your tablet is listed in [this file](https://github.com/DIGImend/digimend-kernel-drivers/blob/master/hid-ids.h) it is likely that the `hid-uclogic` module will take priority over OpenTabletDriver. The easiest way to bypass this is follow the same process as getting rid of the ghost cursor, replacing `wacom` with `hid-uclogic`.
+> Note: blacklisting the hid-uclogic module may result in weird results, and some tablets may no longer be initialized properly.
