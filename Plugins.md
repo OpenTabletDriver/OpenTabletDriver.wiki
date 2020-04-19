@@ -32,7 +32,7 @@ There are multiple plugin interface types, currently just filters, output modes,
 Interface     | Description
 :------------:|-------------
 IFilter       | A filter is defined as a class that takes a `TabletDriverPlugin.Point` and returns one. This can be used to transpose a point, export the point to another application for display, etc.
-IResident     | A resident plugin is a plugin that is started as soon as OpenTabletDriver launches. Resident plugins are initialized by their class constructor and de-initalized by their `Dispose()` method.
+IResident     | A resident plugin is a plugin that is started as soon as OpenTabletDriver launches. Resident plugins are initialized by their class constructor and de-initialized by their `Dispose()` method.
 IOutputMode   | An output mode is a class that takes raw tablet data and makes it actually do something. This interface is the generic output mode that doesn't have any GUI-editable settings.
 IAbsoluteMode | An absolute output mode is a class that takes raw tablet data and transposes a point to an absolute position. This output mode has an input area, which will be used for the tablet inputs and an output area, where the point will be transposed to. It is up to the class to perform all of these calculations.
 IRelativeMode | A relative output mode is a class that takes raw tablet data and transposes it by the changes in the position. This output mode has a horizontal sensitivity setting and a vertical sensitivity setting. It is up to the class to perform the calculations.
