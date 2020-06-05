@@ -1,5 +1,3 @@
-# FAQ (Linux)
-
 ## I have a "ghost cursor" (constantly alternating cursor position)
 This occurs because another program is reading the tablet at the same time as OpenTabletDriver. ([#68](https://github.com/InfinityGhost/OpenTabletDriver/issues/68))
 ##### Temporarily disable the `wacom` module

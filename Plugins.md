@@ -1,5 +1,3 @@
-# OpenTabletDriver Plugins
-
 ## Plugin installation
 
 Installing OpenTabletDriver plugins depends on your operating system. From OpenTabletDriver's GUI, you can click on the `Settings` menu, then click `Open plugin directory...` which will open your file manager to the directory.

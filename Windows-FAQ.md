@@ -1,5 +1,3 @@
-# FAQ (Windows)
-
 ## My XP-Pen tablet fails to open; DeviceIOException: Unable to open HID class device 
 This was brought to attention by issue [#58](https://github.com/InfinityGhost/OpenTabletDriver/issues/58)
 
