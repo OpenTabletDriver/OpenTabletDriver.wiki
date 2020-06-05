@@ -1,5 +1,6 @@
 #### OpenTabletDriver Wiki
 - [Home](https://github.com/InfinityGhost/OpenTabletDriver/wiki)
+- [Installation (Windows)](https://github.com/InfinityGhost/OpenTabletDriver/wiki/Windows-Installation)
 
 ##### Frequently Asked Questions
 - [Windows](https://github.com/InfinityGhost/OpenTabletDriver/wiki/Windows-FAQ)
