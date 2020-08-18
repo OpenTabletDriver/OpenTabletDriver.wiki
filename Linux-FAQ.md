@@ -11,24 +11,24 @@ blacklist wacom
   2. Run `sudo rmmod wacom`
   > Note: this will make the wacom drivers no longer function
 ## The driver fails to open the tablet (DeviceIOException)
-This occurs because you lack the permissions to open a device stream. This can be fixed via the following fixes:
-##### Simple fix; requires you to type your password every time
-  1. Run OpenTabletDriver as root (sudo)
+This occurs because you lack the permissions to open a device stream.
 ##### Permanent fix; requires modifying system files `(etc/udev)`
-  1. Open `/etc/udev/rules.d/30-tablet.rules` as root with a text editor
-  2. Depending on your tablet, use this template to add a new line to the file
+This fix assumes that you have the `dotnet-sdk` and `git` packages installed. If it's not installed, install it through your package manager.
 
-`
-SUBSYSTEM=="hidraw", ATTRS{idVendor}=="[vendorId]", ATTRS{idProduct}=="[productId]", MODE="0660", GROUP="users"
-`
-
-  3. Replace `[vendorId]` and `[productId]` with the equivalent in the tablet's `.xml` in the `OpenTabletDriver/Configurations` directory. You must convert the value from the decimal value to its hexadecimal equivalent.
-  4. Save the file.
-  5. Run `udevadm control --reload` as root to reload the new permissions
-  6. Check to make sure your user is part of the `users` group
-     - Run `groups [username]` to check what groups you are a member of.
-     - Run `usermod -a -G users [username]` to add yourself if needed.
+1. Open a terminal and run this script
+```bash
+git clone https://github.com/InfinityGhost/OpenTabletDriver.git
+git clone https://github.com/InfinityGhost/OpenTabletDriver-udev.git
+cd OpenTabletDriver-udev
+./build.sh
+sudo mv ./build/30-opentabletdriver.rules /etc/udev/rules.d/30-opentabletdriver.rules
+sudo udevadm control --reload-rules
+cd ..
+rm -rf OpenTabletDriver
+rm -rf OpenTabletDriver-udev
+```
+> Note: This script cleans up, so nothing *should* be left over given you execute all commands.
 
 ## Notice for UCLogic tablet owners
 If your tablet is listed in [this file](https://github.com/DIGImend/digimend-kernel-drivers/blob/master/hid-ids.h) it is likely that the `hid-uclogic` module will take priority over OpenTabletDriver. The easiest way to bypass this is follow the same process as getting rid of the ghost cursor, replacing `wacom` with `hid-uclogic`.
-> Note: blacklisting the hid-uclogic module may result in weird results, and some tablets may no longer be initialized properly.
+> Note: Blacklisting the hid-uclogic module may result in weird results, and some tablets may no longer be initialized properly.
