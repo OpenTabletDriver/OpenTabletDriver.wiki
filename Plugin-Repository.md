@@ -1,5 +1,7 @@
 This is a temporary landing page for OpenTabletDriver Plugins.
 
+[**Plugin installation instructions**](https://github.com/InfinityGhost/OpenTabletDriver/wiki/Plugins#plugin-installation)
+
 # Official Plugins
 
 ## [OpenTabletDriverPlugins](https://github.com/InfinityGhost/OpenTabletDriverPlugins)
