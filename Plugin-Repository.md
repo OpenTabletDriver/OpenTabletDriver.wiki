@@ -8,7 +8,7 @@ This is a temporary landing page for OpenTabletDriver Plugins.
 Contains a few plugins built directly for OpenTabletDriver.
 - [Releases](https://github.com/InfinityGhost/OpenTabletDriver/releases)
 
-## [TabletDriverPlugins](https://github.com/InfinityGhost/TabletDriverFilters)
+## [TabletDriverFilters](https://github.com/InfinityGhost/TabletDriverFilters)
 A project dedicated to porting TabletDriver filters to OpenTabletDriver.
 
 - [Releases](https://github.com/InfinityGhost/TabletDriverFilters/releases)
