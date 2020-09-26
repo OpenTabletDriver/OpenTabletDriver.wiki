@@ -29,6 +29,24 @@ rm -rf OpenTabletDriver-udev
 ```
 > Note: This script cleans up, so nothing *should* be left over given you execute all commands.
 
-## Notice for UCLogic tablet owners
-If your tablet is listed in [this file](https://github.com/DIGImend/digimend-kernel-drivers/blob/master/hid-ids.h) it is likely that the `hid-uclogic` module will take priority over OpenTabletDriver. The easiest way to bypass this is follow the same process as getting rid of the ghost cursor, replacing `wacom` with `hid-uclogic`.
-> Note: Blacklisting the hid-uclogic module may result in weird results, and some tablets may no longer be initialized properly.
+## Address already in use
+
+- Reboot your PC. This happens typically after a kernel or package update.
+
+## ArgumentOutOfRangeException: Value [0-15]
+
+- Build and install the udev rules with the script above.
+
+## Failed to initialize virtual tablet/pointer
+
+##### EACCES
+
+- ```sudo chmod 0666 /dev/uinput```
+
+##### ENODEV
+
+- Reboot
+
+## Did a fix not work?
+
+[Open an issue ticket](https://github.com/InfinityGhost/OpenTabletDriver/issues/new/choose), or [join the development Discord](https://discord.gg/P3GYdUS) and ask around.
