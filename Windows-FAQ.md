@@ -1,10 +1,23 @@
-## My XP-Pen tablet fails to open; DeviceIOException: Unable to open HID class device 
-This was brought to attention by issue [#58](https://github.com/InfinityGhost/OpenTabletDriver/issues/58)
+## DeviceIOException: Unable to open HID class device 
 
-This exception occurs because the driver failed to acquire device stream data. This could be a number of issues causing this. Common fixes include:
+This exception occurs because the driver failed to acquire device stream data.
 
-- Installing the XP-Pen drivers alongside OpenTabletDriver
-  1. Install the XP-Pen drivers
-  2. Once installed, stop the XP-Pen drivers and disable any startup options.
+- Uninstall any tablet drivers that were previously installed.
 
-If this doesn't work, [open an issue ticket](https://github.com/InfinityGhost/OpenTabletDriver/issues/new/choose). We are currently working on a fix to this issue that won't require the XP-Pen drivers, but as of right now it doesn't function correctly without them.
+## My cursor works fine on the desktop, but not in osu!
+
+- Disable `Map raw input to osu! window` ingame
+
+## My Gaomon/Huion tablet isn't detected, but is listed as supported
+
+Open Device Manager and search for any of these devices.
+
+- Gaomon HID
+- Huion HID
+- Graphics Tablet Device
+
+If you find them, uninstall them, then replug your tablet.
+
+## Did a fix not work?
+
+[Open an issue ticket](https://github.com/InfinityGhost/OpenTabletDriver/issues/new/choose), or [join the development Discord](https://discord.gg/P3GYdUS) and ask around.
