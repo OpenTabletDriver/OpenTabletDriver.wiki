@@ -48,7 +48,11 @@ Other packaged distributions are linked in the [releases](https://github.com/Inf
 2. Run the following in a terminal:
 ```sh
 # This will install the package, assuming you are in the correct directory
-sudo apt install ./OpenTabletDriver.debmade in the way multiline shit works.
+sudo apt install ./OpenTabletDriver.deb
+# Reload the systemd user unit daemon
+systemctl --user daemon-reload
+# Enable and start the user service
+systemctl --user enable opentabletdriver --now
 ```
 
 ## Arch Linux Installation
@@ -56,7 +60,7 @@ sudo apt install ./OpenTabletDriver.debmade in the way multiline shit works.
 1. Use an AUR helper to install `opentabletdriver-git`
 2. Run the following in a terminal:
 ```sh
-# Reload the systemctl user unit daemon
+# Reload the systemd user unit daemon
 systemctl --user daemon-reload
 # Enable and start the user service
 systemctl --user enable opentabletdriver --now
