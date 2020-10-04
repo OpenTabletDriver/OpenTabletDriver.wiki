@@ -2,9 +2,13 @@
 
 Welcome to the OpenTabletDriver wiki. You can find useful information about OpenTabletDriver here, such as frequently asked questions, common issue fixes, how the driver works, and tips to help improve OpenTabletDriver.
 
-## FAQs
+## Installation
+- [Installation Guide](https://github.com/InfinityGhost/OpenTabletDriver/wiki/Installation-Guide)
+
+## Frequently Asked Questions
 
 FAQs exist for all platforms because of the nature of cross-platform software. Below you can find the FAQs.
 
 - [Windows FAQ](https://github.com/InfinityGhost/OpenTabletDriver/wiki/Windows-FAQ)
 - [Linux FAQ](https://github.com/InfinityGhost/OpenTabletDriver/wiki/Linux-FAQ)
+- MacOS FAQ (TBA)
