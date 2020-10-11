@@ -29,6 +29,10 @@ rm -rf OpenTabletDriver-udev
 ```
 > Note: This script cleans up, so nothing *should* be left over given you execute all commands.
 
+## Poor performance with NVIDIA GPU drivers
+
+- Disable `Force full composition pipeline`
+
 ## Address already in use
 
 - Reboot your PC. This happens typically after a kernel or package update.
