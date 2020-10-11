@@ -12,11 +12,15 @@ This exception occurs because the driver failed to acquire device stream data.
 
 Open Device Manager and search for any of these devices.
 
+It is easier to find these by ordering by connection, which is found under `View -> Devices by Connection`
+
+
 - Gaomon HID
 - Huion HID
 - Graphics Tablet Device
+- HID Tablet
 
-If you find them, uninstall them, then replug your tablet.
+Uninstall them and **check delete driver files when prompted**, then replug tablet
 
 ## Did a fix not work?
 
