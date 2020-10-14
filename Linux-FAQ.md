@@ -17,9 +17,9 @@ This fix assumes that you have the `dotnet-sdk` and `git` packages installed. If
 
 1. Open a terminal and run this script
 ```bash
-git clone https://github.com/InfinityGhost/OpenTabletDriver.git
 git clone https://github.com/InfinityGhost/OpenTabletDriver-udev.git
 cd OpenTabletDriver-udev
+git submodule update --init --remote
 ./build.sh
 sudo mv ./build/30-opentabletdriver.rules /etc/udev/rules.d/30-opentabletdriver.rules
 sudo udevadm control --reload-rules
