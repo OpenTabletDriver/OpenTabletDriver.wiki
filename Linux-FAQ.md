@@ -45,11 +45,20 @@ rm -rf OpenTabletDriver-udev
 
 ##### EACCES
 
-- ```sudo chmod 0666 /dev/uinput```
+```sh
+sudo chmod 0666 /dev/uinput
+```
 
 ##### ENODEV
 
-- Reboot
+- Reboot. Your kernel has likely been updated or some component of uinput has been modified requiring a reboot.
+
+##### ENOENT
+
+- Make sure your kernel was built with uinput.
+```
+INPUT_UINPUT=y
+```
 
 ## Did a fix not work?
 
