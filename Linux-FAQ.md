@@ -41,6 +41,24 @@ rm -rf OpenTabletDriver-udev
 
 - Build and install the udev rules with the script above.
 
+## Daemon crashes with "Neither Wayland nor X11 were detected"
+
+##### X11 & systemd
+1. Open the user unit with an editor
+```sh
+# Opens with whatever program is set to $EDITOR
+sudo -e /usr/lib/systemd/user/opentabletdriver.service
+```
+2. Add this to the end of the `[Service]` block in the file and save
+```
+Environment=DISPLAY=:0
+```
+3. Run the following
+```sh
+systemctl --user daemon-reload
+systemctl --user restart opentabletdriver.service
+```
+
 ## Failed to initialize virtual tablet/pointer
 
 ##### EACCES
