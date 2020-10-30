@@ -74,9 +74,9 @@
 # Conversion Formulas
 
 - Inches to millimeters
-  - <img src="https://render.githubusercontent.com/render/math?math=mm=inches*25.4"/>
+  - <img src="https://render.githubusercontent.com/render/math?math=mm=inches\cdot 25.4"/>
 - Millimeters & LPI to device units
-  - <img src="https://render.githubusercontent.com/render/math?math=px=\frac{mm}{25.4}*LPI"/>
+  - <img src="https://render.githubusercontent.com/render/math?math=px=\frac{mm}{25.4}\cdot LPI"/>
 
 # Shortlist
 
