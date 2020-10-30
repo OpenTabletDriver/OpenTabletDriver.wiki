@@ -26,14 +26,16 @@
 
 - Width
   - The width of the digitizer in millimeters
+  - LPI conversion formula can be used to determine this.
 - Height
   - The height of the digitizer in millimeters
+  - LPI conversion formula can be used to determine this.
 - Max X
   - The maximum horizontal value in device units, or device pixels
-  - LPI conversion formula can be used to determine this.
+  - The tablet debugger can be used determine this.
 - Max Y
   - The maximum vertical value in device units, or device pixels
-  - LPI conversion formula can be used to determine this.
+  - The tablet debugger can be used determine this.
 - Max Pressure
   - The maximum pressure value for the pen
   - Typically whats on the product page - 1
@@ -77,12 +79,14 @@
   - <img src="https://render.githubusercontent.com/render/math?math=mm=inches\cdot 25.4"/>
 - Millimeters & LPI to device units
   - <img src="https://render.githubusercontent.com/render/math?math=px=\frac{mm}{25.4}\cdot LPI"/>
+- LPI & device units to millimeters
+  - <img src="https://render.githubusercontent.com/render/math?math=mm=\frac{LPI}{25.4}\cdot px"/>
 
 # Shortlist
 
 | Property             | Value Type  | Unit / Valid Value | Optional |
 | -------------------- | ----------- | ------------------ | -------- |
-| Name                 | string      | any                | No       |
+| Name                 | string      | n/a                | No       |
 | Width                | double      | mm                 | No       |
 | Height               | double      | mm                 | No       |
 | Max X                | uint        | device px          | No       |
