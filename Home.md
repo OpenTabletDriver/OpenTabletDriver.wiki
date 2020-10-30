@@ -12,3 +12,9 @@ FAQs exist for all platforms because of the nature of cross-platform software. B
 - [Windows FAQ](https://github.com/InfinityGhost/OpenTabletDriver/wiki/Windows-FAQ)
 - [Linux FAQ](https://github.com/InfinityGhost/OpenTabletDriver/wiki/Linux-FAQ)
 - MacOS FAQ (TBA)
+
+## Tablet Configuration Guide
+
+This is for creating new tablet configurations or modifying existing configurations.
+
+- [Configuration Guide](https://github.com/InfinityGhost/OpenTabletDriver/wiki/Configuration-Guide)
