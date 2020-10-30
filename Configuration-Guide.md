@@ -80,7 +80,7 @@
 - Millimeters & LPI to device units
   - <img src="https://render.githubusercontent.com/render/math?math=px=\frac{mm}{25.4}\cdot LPI"/>
 - LPI & device units to millimeters
-  - <img src="https://render.githubusercontent.com/render/math?math=mm=\frac{LPI}{25.4}\cdot px"/>
+  - <img src="https://render.githubusercontent.com/render/math?math=mm=\frac{25.4}{LPI}\cdot px"/>
 
 # Shortlist
 
