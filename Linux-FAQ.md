@@ -1,22 +1,35 @@
 ## I have a "ghost cursor" (constantly alternating cursor position)
+
 This occurs because another program is reading the tablet at the same time as OpenTabletDriver. ([#68](https://github.com/InfinityGhost/OpenTabletDriver/issues/68))
+
 ##### Temporarily disable the `wacom` module
-  1. Run `sudo rmmod wacom`
-  > This will disable the module until your modules are reloaded, ex: on restart, other power events.
+
+1. Run `sudo rmmod wacom`
+
+> This will disable the module until your modules are reloaded, ex: on restart, other power events.
+
 ##### Permanently disable the `wacom` module
-  1. Add this line to `/etc/modprobe.d/blacklist.conf` (create if it doesn't exist)
+
+1. Run the following commands
+
+```sh
+echo "blacklist wacom" | sudo tee -a /etc/modprobe.d/blacklist.conf
+sudo rmmod wacom
 ```
-blacklist wacom
-```
-  2. Run `sudo rmmod wacom`
-  > Note: this will make the wacom drivers no longer function
+
+> Note: This will make the wacom drivers no longer function
+
 ## The driver fails to open the tablet (DeviceIOException)
-This occurs because you lack the permissions to open a device stream.
+
+This occurs because the current user lacks the permissions to open a device stream.
+
 ##### Permanent fix; requires modifying system files `(etc/udev)`
+
 This fix assumes that you have the `dotnet-sdk` and `git` packages installed. If it's not installed, install it through your package manager.
 
 1. Open a terminal and run this script
-```bash
+
+```sh
 git clone https://github.com/InfinityGhost/OpenTabletDriver-udev.git
 cd OpenTabletDriver-udev
 git submodule update --init --remote
@@ -27,6 +40,7 @@ cd ..
 rm -rf OpenTabletDriver
 rm -rf OpenTabletDriver-udev
 ```
+
 > Note: This script cleans up, so nothing *should* be left over given you execute all commands.
 
 ## Poor performance with NVIDIA GPU drivers
