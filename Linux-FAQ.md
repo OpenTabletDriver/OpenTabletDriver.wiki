@@ -34,7 +34,7 @@ git clone https://github.com/InfinityGhost/OpenTabletDriver-udev.git
 cd OpenTabletDriver-udev
 git submodule update --init --remote
 ./build.sh
-sudo mv ./build/30-opentabletdriver.rules /etc/udev/rules.d/30-opentabletdriver.rules
+sudo mv ./build/99-opentabletdriver.rules /etc/udev/rules.d/99-opentabletdriver.rules
 sudo udevadm control --reload-rules
 cd ..
 rm -rf OpenTabletDriver
