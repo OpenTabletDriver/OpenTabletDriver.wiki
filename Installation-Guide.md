@@ -45,7 +45,7 @@ Other packaged distributions are linked in the [releases](https://github.com/Inf
 
 1. Download the [latest release](https://github.com/InfinityGhost/OpenTabletDriver/releases): `OpenTabletDriver.deb`
     > This is found under the `Assets` expander, which may be collapsed. Click to open it.
-2. Download the the [latest Microsoft package repository package](https://packages.microsoft.com/config/)
+2. Download the the [latest Microsoft package repository package](https://packages.microsoft.com/config/): `packages-microsoft-prod.deb`
     > You can find the one you need by browsing through the index to your current distribution
 3. Run the following in a terminal:
 ```sh
