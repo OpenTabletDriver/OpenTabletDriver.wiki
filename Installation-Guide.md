@@ -45,8 +45,15 @@ Other packaged distributions are linked in the [releases](https://github.com/Inf
 
 1. Download the [latest release](https://github.com/InfinityGhost/OpenTabletDriver/releases): `OpenTabletDriver.deb`
     > This is found under the `Assets` expander, which may be collapsed. Click to open it.
-2. Run the following in a terminal:
+2. Download the the [latest Microsoft package repository package](https://packages.microsoft.com/config/)
+    > You can find the one you need by browsing through the index to your current distribution
+3. Run the following in a terminal:
 ```sh
+# Add the Microsoft Packages repository, use the URL related to your distribution
+sudo dpkg -i packages-microsoft-prod.deb
+# Install the .NET runtime
+sudo apt update; sudo apt install -y apt-transport-https; sudo apt update
+sudo apt install -y dotnet-sdk-5.0
 # This will install the package, assuming you are in the correct directory
 sudo apt install ./OpenTabletDriver.deb
 # Reload the systemd user unit daemon
