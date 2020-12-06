@@ -5,7 +5,7 @@
   - [Debian/Ubuntu Installation](#debianubuntu-installation)
   - [Arch Linux Installation](#arch-linux-installation)
 - [MacOS (Experimental)](#macos-experimental)
-  - [Portable](#portable-1)
+  - [Portable or Install](#portable-or-install)
 
 # Windows
 
@@ -79,16 +79,9 @@ MacOS is a bit difficult to get working on newer versions, such as Catalina or M
 
 If you are running an older version such as High Sierra, these can be skipped.
 
-## Portable
+## Portable or Install
 
 1. Download the [latest release](https://github.com/InfinityGhost/OpenTabletDriver/releases): `OpenTabletDriver.osx-x64.tar.gz`
 2. Download and install the [.NET 5 Runtime](https://dotnet.microsoft.com/download/dotnet/5.0)
-3. Extract it to a known directory.
-4. Using a terminal, navigate to the directory you extracted to.
-5. In that terminal, run:
-    > If it fails to start due to stuff being unsigned, you will have to allow each file in the directory individually.
-```sh
-dotnet ./OpenTabletDriver.Daemon.dll & open ./OpenTabletDriver.UX.MacOS.app
-```
-
-You will have to perform steps 4-5 each time you wish to run the driver, until we figure out a better way to use this.
+3. Extract it, and drag the `OpenTabletDriver.app` into your applications folder.
+4. Run the app.
