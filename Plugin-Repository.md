@@ -11,7 +11,7 @@ Contains a few plugins built directly for OpenTabletDriver.
 ## [TabletDriverFilters](https://github.com/OpenTabletDriver/TabletDriverFilters)
 A project dedicated to porting TabletDriver filters to OpenTabletDriver.
 
-- [Download](https://github.com/InfinityGhost/TabletDriverFilters/releases)
+- [Download](https://github.com/OpenTabletDriver/TabletDriverFilters/releases)
 
 # Plugins by other developers
 
