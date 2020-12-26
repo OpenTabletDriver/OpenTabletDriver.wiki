@@ -4,10 +4,6 @@ This is a temporary landing page for OpenTabletDriver Plugins.
 
 # Official Plugins
 
-## [OpenTabletDriverPlugins](https://github.com/InfinityGhost/OpenTabletDriverPlugins)
-Contains a few plugins built directly for OpenTabletDriver.
-- [Download](https://github.com/InfinityGhost/OpenTabletDriver/releases)
-
 ## [TabletDriverFilters](https://github.com/OpenTabletDriver/TabletDriverFilters)
 A project dedicated to porting TabletDriver filters to OpenTabletDriver.
 
