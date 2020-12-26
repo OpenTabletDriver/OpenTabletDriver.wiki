@@ -1,4 +1,6 @@
-This is a temporary landing page for OpenTabletDriver Plugins.
+**This is a temporary landing page for OpenTabletDriver Plugins.**
+
+At the release of v0.5.0, plugins will instead be installed via the plugin manager from the new [**plugin repository**](https://github.com/OpenTabletDriver/Plugin-Repository)
 
 [**Plugin installation instructions**](https://github.com/InfinityGhost/OpenTabletDriver/wiki/Plugins#plugin-installation)
 
