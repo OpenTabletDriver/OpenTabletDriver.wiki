@@ -61,18 +61,18 @@ sudo rmmod hid-uclogic
 ##### X11 & systemd
 
 > Note: This is just a quick and dirty fix to get OpenTabletDriver running.
-> Future updates will override this file and you will have to repeat this process after each update.
 > 
 > Your `.xinitrc` is likely configured improperly and the `DISPLAY` environment variable isn't set for systemd.
 > Proper configuration for the `.xinitrc` file can be found [here](https://wiki.archlinux.org/index.php/Xinit#Configuration).
 
-1. Open the user unit with an editor
+1. Create an override file
 ```sh
 # Opens with whatever program is set to $EDITOR
-sudo -e /usr/lib/systemd/user/opentabletdriver.service
+systemctl --user edit opentabletdriver.service
 ```
-2. Add this to the end of the `[Service]` block in the file and save
+2. Add this block below the first 2 lines of the file, then save and exit.
 ```
+[Service]
 Environment=DISPLAY=:0
 ```
 3. Run the following
