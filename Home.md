@@ -9,6 +9,7 @@ Welcome to the OpenTabletDriver wiki. You can find useful information about Open
 
 FAQs exist for all platforms because of the nature of cross-platform software. Below you can find the FAQs.
 
+- [General FAQ](https://github.com/InfinityGhost/OpenTabletDriver/wiki/General-FAQ)
 - [Windows FAQ](https://github.com/InfinityGhost/OpenTabletDriver/wiki/Windows-FAQ)
 - [Linux FAQ](https://github.com/InfinityGhost/OpenTabletDriver/wiki/Linux-FAQ)
 - MacOS FAQ (TBA)

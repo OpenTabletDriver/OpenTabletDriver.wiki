@@ -3,12 +3,12 @@
 - [Installation](https://github.com/InfinityGhost/OpenTabletDriver/wiki/Installation-Guide)
 
 ##### Frequently Asked Questions
-- [Windows](https://github.com/InfinityGhost/OpenTabletDriver/wiki/Windows-FAQ)
-- [Linux](https://github.com/InfinityGhost/OpenTabletDriver/wiki/Linux-FAQ)
+- [FAQ](General-FAQ)
+  - [Windows](https://github.com/InfinityGhost/OpenTabletDriver/wiki/Windows-FAQ)
+  - [Linux](https://github.com/InfinityGhost/OpenTabletDriver/wiki/Linux-FAQ)
 
 ##### Configuration Guide
 - [Configuration Guide](https://github.com/InfinityGhost/OpenTabletDriver/wiki/Configuration-Guide)
 
 ##### Plugins
-- [Installation](https://github.com/InfinityGhost/OpenTabletDriver/wiki/Plugins#plugin-installation)
 - [Developing](https://github.com/InfinityGhost/OpenTabletDriver/wiki/Plugins#writing-opentabletdriver-plugins)
