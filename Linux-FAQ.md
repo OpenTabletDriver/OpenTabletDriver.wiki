@@ -50,8 +50,8 @@ rm -rf OpenTabletDriver-udev
 1. Run the following script
 
 ```sh
-echo "blacklist hid-uclogic" | sudo tee -a /etc/modprobe.d/blacklist.conf
-sudo rmmod hid-uclogic
+echo "blacklist hid_uclogic" | sudo tee -a /etc/modprobe.d/blacklist.conf
+sudo rmmod hid_uclogic
 ```
 
 2. Replug your tablet and re-detect in OpenTabletDriver if it hasn't already
