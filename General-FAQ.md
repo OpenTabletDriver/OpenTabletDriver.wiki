@@ -23,9 +23,9 @@ This can be performed from the UI, or performed manually.
 
 | Proprietary Driver | Formulas |
 | :----------------: | -------- |
-| Wacom, VEIKK | `Width = (Right - Left) / 100` <br>`Height = (Bottom - Top) / 100`</br> <br>`X Offset = (Left / 100) + (Width / 2)`</br> <br>`Y Offset = (Top / 100) + (Height / 2)`</br>
-| XP-Pen | `Width = W / 3.937` <br>`Height = H / 3.937`</br> <br>`X Offset = (Width / 2) + (X / 3.937)`</br> <br>`Y Offset = (Height / 2) + (Y / 3.937)`</br>
-| Huion, Gaomon | `Width = (Right - Left) * tabletWidth` <br>`Height = (Bottom - Top) * tabletHeight`</br> <br>`X Offset = (Width / 2) + (Left * tabletWidth)`</br> <br>`Y Offset = (Height / 2) + (Top * tabletHeight)`</br>
+| Wacom, VEIKK | `Width = (Right - Left) / 100`<br> `Height = (Bottom - Top) / 100`<br> `X Offset = (Left / 100) + (Width / 2)`<br> `Y Offset = (Top / 100) + (Height / 2)`
+| XP-Pen | `Width = W / 3.937`<br> `Height = H / 3.937`<br> `X Offset = (Width / 2) + (X / 3.937)`<br> `Y Offset = (Height / 2) + (Y / 3.937)`
+| Huion, Gaomon | `Width = (Right - Left) * tabletWidth`<br> `Height = (Bottom - Top) * tabletHeight`<br> `X Offset = (Width / 2) + (Left * tabletWidth)`<br> `Y Offset = (Height / 2) + (Top * tabletHeight)`
 
 > Notes: Huion and Gaomon areas use a "percentage area", which uses a percentage of the tablet's maximum area to calculate the area.
 > 
