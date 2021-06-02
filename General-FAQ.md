@@ -8,6 +8,19 @@
 
 ----------
 
+## Command Line Arguments
+
+### UI
+|      Argument       | Description                                  |
+| :-----------------: | -------------------------------------------- |
+| `--minimized`, `-m` | Starts the application in a minimized state. |
+
+### Daemon
+|     Argument      | Description                            |
+| :---------------: | -------------------------------------- |
+| `--appdata`, `-a` | Specifies the application data source. |
+| `--config`, `-c`  | Specifies the configuration directory. |
+
 ## Proprietary Driver Area Conversions
 
 This can be performed from the UI, or performed manually.
@@ -21,11 +34,11 @@ This can be performed from the UI, or performed manually.
 
 ### Manually
 
-| Proprietary Driver | Formulas |
-| :----------------: | -------- |
-| Wacom, VEIKK | `Width = (Right - Left) / 100`<br> `Height = (Bottom - Top) / 100`<br> `X Offset = (Left / 100) + (Width / 2)`<br> `Y Offset = (Top / 100) + (Height / 2)`
-| XP-Pen | `Width = W / 3.937`<br> `Height = H / 3.937`<br> `X Offset = (Width / 2) + (X / 3.937)`<br> `Y Offset = (Height / 2) + (Y / 3.937)`
-| Huion, Gaomon | `Width = (Right - Left) * tabletWidth`<br> `Height = (Bottom - Top) * tabletHeight`<br> `X Offset = (Width / 2) + (Left * tabletWidth)`<br> `Y Offset = (Height / 2) + (Top * tabletHeight)`
+| Proprietary Driver | Formulas                                                                                                                                                                                     |
+| :----------------: | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|    Wacom, VEIKK    | `Width = (Right - Left) / 100`<br> `Height = (Bottom - Top) / 100`<br> `X Offset = (Left / 100) + (Width / 2)`<br> `Y Offset = (Top / 100) + (Height / 2)`                                   |
+|       XP-Pen       | `Width = W / 3.937`<br> `Height = H / 3.937`<br> `X Offset = (Width / 2) + (X / 3.937)`<br> `Y Offset = (Height / 2) + (Y / 3.937)`                                                          |
+|   Huion, Gaomon    | `Width = (Right - Left) * tabletWidth`<br> `Height = (Bottom - Top) * tabletHeight`<br> `X Offset = (Width / 2) + (Left * tabletWidth)`<br> `Y Offset = (Height / 2) + (Top * tabletHeight)` |
 
 > Notes: Huion and Gaomon areas use a "percentage area", which uses a percentage of the tablet's maximum area to calculate the area.
 > 
