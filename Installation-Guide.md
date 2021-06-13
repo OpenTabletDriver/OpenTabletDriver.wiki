@@ -69,7 +69,7 @@ systemctl --user enable opentabletdriver --now
 
 ## Arch Linux Installation
 
-1. Use an AUR helper to install `opentabletdriver-git`
+1. Use an AUR helper to install `opentabletdriver`
 2. Run the following in a terminal:
 ```sh
 # Reload the systemd user unit daemon
