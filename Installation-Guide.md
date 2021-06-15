@@ -11,7 +11,7 @@
 
 Installation on Windows can be either portable or installed with the installer/auto-updater.
 
-1. Install [**.NET 5 Desktop Runtime x64**](https://dotnet.microsoft.com/download/dotnet/5.0), other versions will not work.
+1. Install [**.NET 5 Desktop Runtime x64**](https://dotnet.microsoft.com/download/dotnet/5.0/runtime), other versions will not work.
 2. Follow either the [installer](#installer) or [portable](#portable) installation method.
 
 ## Installer
