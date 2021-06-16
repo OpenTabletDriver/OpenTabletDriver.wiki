@@ -10,10 +10,17 @@ This exception occurs because the driver failed to acquire device stream data.
 
 ## My Gaomon/Huion tablet isn't detected, but is listed as supported
 
-Open Device Manager and search for any of these devices.
+This is most commonly the result of manufacturer driver leftovers.
 
-It is easier to find these by ordering by connection, which is found under `View -> Devices by Connection`
+Perform **one** of the following
 
+- **Recommended:** Use the [WinUSBCleanup](https://github.com/X9VoiD/WinUSBCleanup/releases/latest) script to automatically clean up leftovers.
+- Perform cleanup [manually](#manual-cleanup).
+
+### Manual Cleanup
+
+- Open Device Manager and search for any of these devices.
+  > It is easier to find these by ordering by connection, which is found under `View -> Devices by Connection`
 
 - Gaomon HID
 - Huion HID
