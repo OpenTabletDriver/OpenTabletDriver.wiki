@@ -4,6 +4,7 @@
 - [Linux](#linux)
   - [Debian/Ubuntu Installation](#debianubuntu-installation)
   - [Arch Linux Installation](#arch-linux-installation)
+  - [Gentoo Linux Installation](#gentoo-linux-installation)
 - [MacOS (Experimental)](#macos-experimental)
   - [Portable or Install](#portable-or-install)
 
@@ -24,7 +25,7 @@ Installation on Windows can be either portable or installed with the installer/a
     > You will be using the installer/updater to launch OpenTabletDriver and keep up to date.
 3. Run `OpenTabletDriver.Installer.exe`, and click `Install`.
 4. Once installation is complete, click `Start`.
-  
+
 To relaunch OpenTabletDriver at any point after, just run the same `OpenTabletDriver.Installer.exe` file.
 
 ## Portable
@@ -77,6 +78,22 @@ systemctl --user daemon-reload
 # Enable and start the user service
 systemctl --user enable opentabletdriver --now
 ```
+
+## Gentoo Linux Installation
+1. Add Guru overlay
+
+	Layman: https://wiki.gentoo.org/wiki/Layman `# layman -a guru` and `# layman -s guru`
+
+	eselect-repository: https://wiki.gentoo.org/wiki/Eselect/Repository `# eselect repository enable guru` and `emerge --sync guru`
+
+2. Accept Keywords
+
+  Edit `/etc/portage/package.accept_keywords`
+  ```
+  x11-drivers/OpenTabletDriver-bin ~amd64
+  ```
+
+3. Run `# emerge OpenTabletDriver-bin`
 
 # MacOS (Experimental)
 
