@@ -12,7 +12,7 @@
 
 Installation on Windows can be either portable or installed with the installer/auto-updater.
 
-1. Install [**.NET 5 Desktop Runtime x64**](https://dotnet.microsoft.com/download/dotnet/5.0/runtime), other versions will not work.
+1. Install [**.NET 5 Desktop Runtime x64**](http://opentabletdriver.net/framework).
 2. Follow either the [installer](#installer) or [portable](#portable) installation method.
 
 ## Installer
@@ -104,6 +104,6 @@ If you are running an older version such as High Sierra, these can be skipped.
 ## Portable or Install
 
 1. Download the [latest release](https://github.com/InfinityGhost/OpenTabletDriver/releases): `OpenTabletDriver.osx-x64.tar.gz`
-2. Download and install the [.NET 5 Runtime](https://dotnet.microsoft.com/download/dotnet/5.0)
+2. Download and install the [.NET 5 Runtime](http://opentabletdriver.net/framework/)
 3. Extract it, and drag the `OpenTabletDriver.app` into your applications folder.
 4. Run the app.
