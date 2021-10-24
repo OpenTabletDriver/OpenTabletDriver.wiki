@@ -1,3 +1,5 @@
+**This is out of date, and will be removed as of the v0.6.0 release. The updated wiki can be found [here](https://opentabletdriver.net/Wiki).**
+
 ## I have a "ghost cursor" (constantly alternating cursor position)
 
 This occurs because another program is reading the tablet at the same time as OpenTabletDriver. ([#68](https://github.com/InfinityGhost/OpenTabletDriver/issues/68))

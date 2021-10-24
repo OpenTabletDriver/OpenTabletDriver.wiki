@@ -1,3 +1,5 @@
+**This is out of date, and will be removed as of the v0.6.0 release. The updated wiki can be found [here](https://opentabletdriver.net/Wiki).**
+
 ## DeviceIOException: Unable to open HID class device 
 
 This exception occurs because the driver failed to acquire device stream data.

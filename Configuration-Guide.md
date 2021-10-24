@@ -1,3 +1,5 @@
+**This is out of date, and will be removed as of the v0.6.0 release. The updated wiki can be found [here](https://opentabletdriver.net/Wiki).**
+
 - [Device information](#device-information)
   - [Identifiers Overview](#identifiers-overview)
 - [Conversion Formulas](#conversion-formulas)

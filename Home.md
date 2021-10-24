@@ -2,6 +2,8 @@
 
 Welcome to the OpenTabletDriver wiki. You can find useful information about OpenTabletDriver here, such as frequently asked questions, common issue fixes, how the driver works, and tips to help improve OpenTabletDriver.
 
+**This is out of date, and will be removed as of the v0.6.0 release. The updated wiki can be found [here](https://opentabletdriver.net/Wiki).**
+
 ## Installation
 - [Installation Guide](Installation-Guide)
 
